@@ -1,0 +1,7 @@
+La interfaz tendría un formulario para registrar cada nueva incidencia con campos como título, descripción y fecha.
+
+Además, tendría una lista ordenada donde se puedan visualizar todas las incidencias registradas para que los usuarios puedan consultarlas.
+
+Cada incidencia tendría un botón para ver más información y un indicador que muestre el estado del caso, por ejemplo: pendiente, en proceso o resuelto.
+
+Finalmente, la interfaz sería sencilla, fácil de usar y no mostraría información personal ni de los demás usuarios.

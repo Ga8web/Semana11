@@ -1,0 +1,11 @@
+¿Por qué una plataforma tecnológica que promueve participación ciudadana debe
+ tener base de datos, autenticación de usuarios y protección de información?  
+     
+ Pienso que una plataforma tecnológica que promueve la participación ciudadana
+ debe tener una base de datos confiable que respete la privacidad de los usuarios. 
+Además, debe brindar solo la información necesaria para evitar el uso indebido de 
+los datos. La autenticación de usuarios también es importante porque permite que
+ solo las personas autorizadas puedan acceder a sus cuentas. De esta manera, se 
+evita el robo de información personal y que los datos caigan en manos equivocadas. 
+Todo esto ayuda a proteger la información de los usuarios, genera confianza en la
+ plataforma y permite que las personas participen de forma segura y responsable.

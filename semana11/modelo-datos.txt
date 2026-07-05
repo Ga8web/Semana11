@@ -1,0 +1,23 @@
+Entidad: Ciudadano
+
+Campos principales:
+
+id
+nombre
+correo electrónico
+teléfono
+
+Propósito:
+Guardar la información de los ciudadanos que registran incidencias en la plataforma.
+
+Entidad: Incidencia
+
+Campos principales:
+id
+título
+descripción
+fecha
+estado
+
+Propósito:
+Guardar las incidencias enviadas por los ciudadanos para que puedan ser revisadas y recibir una solución.

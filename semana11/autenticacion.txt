@@ -1,0 +1,22 @@
+El login es como una puerta con seguro que identifica 
+al usuario para que pueda ingresar a la aplicación.
+
+
+
+
+
+Las rutas deben estar protegidas porque contienen
+ información privada que solo puede ser vista por
+ las personas autorizadas y así se evitan riesgos 
+para la comunidad.
+
+
+
+
+
+No se deben publicar nombres completos, 
+correos electrónicos, teléfonos, 
+direcciones, documentos
+ de identidad ni ningún 
+otro dato personal.
+
